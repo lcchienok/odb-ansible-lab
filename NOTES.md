@@ -31,3 +31,4 @@ ansible -m ansible.builtin.command -a "cat /tmp/ip.txt" all
 ```
 ansible-playbook ansible-vars.yml
 ansible-playbook ansible-vars.yml --check
+ansible-playbook ansible-vars.yml --limit has_attached_disks
